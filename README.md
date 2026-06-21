@@ -360,5 +360,5 @@ Distributed under the MIT License. See LICENSE.txt for more information.
 <div align="center">
    ⭐ Star this repo if you find it useful!
    <br/>
-   Made with ❤️ by [Aman, Nabil, Bhumi] 
+   Made with ❤️ by [Bhumi] 
    <br/>
